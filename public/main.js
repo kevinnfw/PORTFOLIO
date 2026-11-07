@@ -352,7 +352,7 @@ currentFrame = targetFrame;
     const experienceLinks = [
   'https://www.instagram.com/bemfdkkudinus/',
   'https://www.instagram.com/diskominfokotasemarang?exln=MTV4ZDZtbGJnMWdsag==',
-  '#',
+  'https://www.instagram.com/cuangamestore/',
   'https://www.tiktok.com/@tosorvest.id?_r=1&_t=ZS-9AseEsWl9J1'
 ];
 
