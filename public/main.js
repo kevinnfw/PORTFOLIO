@@ -1230,7 +1230,7 @@ if (discoverBtn) {
 })();
 
 /* -------------------------------------------------------------
-   Contact Form Handler (Sends inquiry to kevinfarell1958@gmail.com)
+   Contact Form Handler (Sends inquiry to 111202214754@mhs.dinus.ac.id)
    ------------------------------------------------------------- */
 (function initContactForm() {
   const form = document.getElementById('contact-form');
@@ -1282,7 +1282,7 @@ if (discoverBtn) {
     });
 
     try {
-      const response = await fetch('https://formsubmit.co/ajax/kevinfarell1958@gmail.com', {
+      const response = await fetch('https://formsubmit.co/ajax/111202214754@mhs.dinus.ac.id', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -1302,7 +1302,7 @@ if (discoverBtn) {
           </svg>
           <div>
             <strong>Message Sent Successfully!</strong><br />
-            Thank you, your inquiry has been sent to kevinfarell1958@gmail.com. I will get back to you shortly.
+            Thank you, your inquiry has been sent to 111202214754@mhs.dinus.ac.id. I will get back to you shortly.
           </div>
         `;
         statusEl.style.display = 'flex';
@@ -1313,7 +1313,7 @@ if (discoverBtn) {
     } catch (err) {
       console.warn('Form submission notice:', err);
       // Fallback: mailto link
-      const email = 'kevinfarell1958@gmail.com';
+      const email = '111202214754@mhs.dinus.ac.id';
       const subject = encodeURIComponent(subjectHidden ? subjectHidden.value : 'Portfolio Contact');
       const body = encodeURIComponent(
         `Name: ${dataObj.name || ''}\n` +
@@ -1333,7 +1333,7 @@ if (discoverBtn) {
         </svg>
         <div>
           <strong>Connection notice:</strong> Could not connect to the form gateway automatically.<br />
-          <a href="${mailtoUrl}" target="_blank" style="color: #38bdf8; font-weight: 700; text-decoration: underline;">Click here to send directly to kevinfarell1958@gmail.com</a>
+          <a href="${mailtoUrl}" target="_blank" style="color: #38bdf8; font-weight: 700; text-decoration: underline;">Click here to send directly to 111202214754@mhs.dinus.ac.id</a>
         </div>
       `;
       statusEl.style.display = 'flex';
