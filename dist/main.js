@@ -1282,7 +1282,7 @@ if (discoverBtn) {
     });
 
     try {
-      const response = await fetch('https://formsubmit.co/ajax/kevinfarell1958@gmail.com', {
+      const response = await fetch('https://formsubmit.co/ajax/111202214754@mhs.dinus.ac.id', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

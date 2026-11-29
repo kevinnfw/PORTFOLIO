@@ -1293,7 +1293,7 @@ if (discoverBtn) {
 
       const result = await response.json().catch(() => ({}));
 
-      if (response.ok || result.success === "true" || result.success === true) {
+      if (result.success === "true" || result.success === true) {
         statusEl.className = 'form-status-alert is-success';
         statusEl.innerHTML = `
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
