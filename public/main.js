@@ -327,14 +327,14 @@ currentFrame = targetFrame;
       tag: 'ENTREPRENEURSHIP · ACCOUNT MANAGEMENT',
       headline: 'ONLINE GAMING ACCOUNT BUSINESS',
       fontClass: 'font-slide-2',
-      desc: 'Mengelola akun Instagram **@cuangamestore** untuk bisnis jual beli akun Mobile Legends, mencakup pengelolaan daftar akun yang dijual, penentuan harga, komunikasi dengan pelanggan, negosiasi, pemrosesan transaksi, serta layanan dukungan setelah penjualan.',
+      desc: 'Mengelola akun Instagram @cuangamestore untuk bisnis jual beli akun Mobile Legends, mencakup pengelolaan daftar akun yang dijual, penentuan harga, komunikasi dengan pelanggan, negosiasi, pemrosesan transaksi, serta layanan dukungan setelah penjualan.',
       counter: '03',
     },
     {
       tag: 'FINANCIAL CONTENT · TIKTOK',
       headline: 'INDONESIAN STOCK INFORMATION',
       fontClass: 'font-slide-1',
-      desc: 'Mengelola dan mengembangkan akun TikTok **@tosorvest.id** yang berfokus pada pasar saham Indonesia, dengan memproduksi konten seputar berita saham, perkembangan pasar, serta informasi keuangan yang ditujukan bagi investor ritel.',
+      desc: 'Mengelola dan mengembangkan akun TikTok @tosorvest.id yang berfokus pada pasar saham Indonesia, dengan memproduksi konten seputar berita saham, perkembangan pasar, serta informasi keuangan yang ditujukan bagi investor ritel.',
       counter: '04',
     },
   ];
